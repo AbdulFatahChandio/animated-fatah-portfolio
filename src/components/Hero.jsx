@@ -19,7 +19,7 @@ const Hero = () => {
   }, []);
 
   return (
-    <div id="home" className="relative w-full bg-[#050505]">
+    <div id="home" className="relative w-full bg-[#081b33]">
       <GlyphPortal
         word="FATAH"
         focusChar="F"
@@ -32,9 +32,9 @@ const Hero = () => {
         style={{
           // Letters are a clip into --gp-field on top of --gp-paper.
           // Paper must stay black; field must be bright red or the name disappears.
-          '--gp-paper': '#050505',
+          '--gp-paper': '#081b33',
           '--gp-ink': '#ffffff',
-          '--gp-field': '#E50914',
+          '--gp-field': '#d97706',
           '--gp-foreground': '#ffffff',
         }}
         background={
@@ -43,9 +43,9 @@ const Hero = () => {
             style={{
               transform: 'scale(var(--gp-field-scale, 1))',
               background: `
-                radial-gradient(circle at 30% 20%, #ff2a2a 0%, transparent 42%),
-                radial-gradient(circle at 70% 70%, #7f0008 0%, transparent 45%),
-                linear-gradient(145deg, #E50914 0%, #b20710 48%, #6b0008 100%)
+                radial-gradient(circle at 30% 20%, #fbbf24 0%, transparent 42%),
+                radial-gradient(circle at 70% 70%, #78350f 0%, transparent 45%),
+                linear-gradient(145deg, #f59e0b 0%, #b45309 48%, #78350f 100%)
               `,
             }}
           />
@@ -53,7 +53,7 @@ const Hero = () => {
         front={
           <>
             <div className="absolute top-8 left-6 right-6 md:left-12 md:right-12 flex items-center justify-between gap-4 pointer-events-none">
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded bg-black/80 border border-red-600/40 text-[10px] font-mono uppercase tracking-widest text-white">
+              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded bg-[#102643]/90 border border-red-600/40 text-[10px] font-mono uppercase tracking-widest text-white">
                 <span className="w-1.5 h-1.5 rounded-full bg-red-600 animate-ping" />
                 <span className="text-red-500 font-bold">Fullstack Developer</span>
                 <span className="text-white/40">|</span>
@@ -94,7 +94,7 @@ const Hero = () => {
             <div className="flex flex-wrap gap-3 relative z-10">
               <a
                 href="#projects"
-                className="min-h-11 min-w-[44px] touch-manipulation px-8 py-3.5 bg-white text-black font-bold text-xs uppercase tracking-widest rounded hover:bg-red-600 hover:text-white transition-all duration-300 inline-flex items-center justify-center gap-2"
+                className="min-h-11 min-w-[44px] touch-manipulation px-8 py-3.5 bg-amber-700 text-white font-bold text-xs uppercase tracking-widest rounded hover:bg-amber-800 transition-all duration-300 inline-flex items-center justify-center gap-2"
               >
                 View Projects
               </a>
@@ -102,7 +102,7 @@ const Hero = () => {
                 href="https://www.linkedin.com/in/abdul-fatah-chandio/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="min-h-11 min-w-[44px] touch-manipulation px-8 py-3.5 bg-neutral-900 text-white border border-white/20 font-bold text-xs uppercase tracking-widest rounded hover:border-red-600/50 transition-all duration-300 inline-flex items-center justify-center"
+                className="min-h-11 min-w-[44px] touch-manipulation px-8 py-3.5 bg-amber-800 text-white border border-amber-500/60 font-bold text-xs uppercase tracking-widest rounded hover:bg-amber-900 transition-all duration-300 inline-flex items-center justify-center"
               >
                 Contact Me
               </a>
@@ -110,7 +110,7 @@ const Hero = () => {
           </div>
 
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
-            <div className="relative w-[240px] md:w-[280px] p-3 bg-[#141414] rounded-2xl border border-red-600/40 shadow-[0_30px_60px_rgba(0,0,0,0.9)]">
+            <div className="relative w-[240px] md:w-[280px] p-3 bg-[#102643] rounded-2xl border border-red-600/40 shadow-[0_30px_60px_rgba(0,0,0,0.9)]">
               <div className="mb-2 w-fit px-3 py-1 bg-red-600 text-white font-mono text-[10px] font-bold tracking-widest rounded">
                 FEATURED DEV
               </div>

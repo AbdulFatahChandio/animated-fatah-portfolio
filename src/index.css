@@ -2,6 +2,13 @@
 
 @theme {
   --animate-float: float 6s ease-in-out infinite;
+  --color-red-400: #fbbf24;
+  --color-red-500: #f59e0b;
+  --color-red-600: #d97706;
+  --color-red-700: #b45309;
+  --color-red-800: #92400e;
+  --color-red-900: #78350f;
+  --color-rose-600: #d97706;
 
   @keyframes float {
     0%, 100% { transform: translateY(0); }
@@ -38,7 +45,7 @@ html.lenis body {
 body {
   margin: 0;
   padding: 0;
-  background-color: #000;
+  background-color: #081b33;
   color: #fff;
 }
 
@@ -54,7 +61,7 @@ body {
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
   background: linear-gradient(
     165deg,
-    rgba(229, 9, 20, 0.08) 0%,
+    rgba(245, 158, 11, 0.08) 0%,
     transparent 42%,
     transparent 100%
   );
@@ -66,7 +73,7 @@ body {
   opacity: 1;
   background: linear-gradient(
     165deg,
-    rgba(229, 9, 20, 0.16) 0%,
+    rgba(245, 158, 11, 0.16) 0%,
     transparent 48%,
     transparent 100%
   );

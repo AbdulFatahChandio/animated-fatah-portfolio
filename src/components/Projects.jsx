@@ -44,10 +44,10 @@ const projectsData = [
 ];
 
 const projectCardShellClass =
-  "block w-full h-full rounded-[24px] overflow-hidden border border-white/15 bg-[#141414]/95 backdrop-blur-2xl shadow-[0_25px_50px_rgba(0,0,0,0.9)] transition-all duration-500 group hover:scale-[1.04] hover:border-red-600 hover:shadow-[0_35px_80px_rgba(229,9,20,0.35)] hover:-translate-y-2 relative z-10 p-6 md:p-7 flex flex-col justify-between";
+  "block w-full h-full rounded-[24px] overflow-hidden border border-white/15 bg-[#102643]/95 backdrop-blur-2xl shadow-[0_25px_50px_rgba(0,0,0,0.9)] transition-all duration-500 group hover:scale-[1.04] hover:border-red-600 hover:shadow-[0_35px_80px_rgba(245,158,11,0.35)] hover:-translate-y-2 relative z-10 p-6 md:p-7 flex flex-col justify-between";
 
 const projectCardMobileClass =
-  "block w-full h-full rounded-[24px] overflow-hidden border border-white/15 bg-[#141414] p-6 flex flex-col justify-between shadow-[0_20px_40px_rgba(0,0,0,0.9)] group";
+  "block w-full h-full rounded-[24px] overflow-hidden border border-white/15 bg-[#102643] p-6 flex flex-col justify-between shadow-[0_20px_40px_rgba(0,0,0,0.9)] group";
 
 function ProjectCardBody({ project }) {
   return (
@@ -83,7 +83,7 @@ function ProjectCardBody({ project }) {
           <span aria-hidden="true">&#8599;</span>
         </a>
       )}
-      <div className="absolute bottom-4 right-4 w-2 h-2 rounded-full bg-red-600 group-hover:shadow-[0_0_15px_#E50914] transition-all" />
+      <div className="absolute bottom-4 right-4 w-2 h-2 rounded-full bg-red-600 group-hover:shadow-[0_0_15px_#f59e0b] transition-all" />
     </>
   );
 }
@@ -224,7 +224,7 @@ const Projects = () => {
   }, []);
 
   return (
-    <section id="projects" ref={containerRef} className="bg-[#0b0b0b] min-h-0 md:min-h-[240vh] relative font-sans overflow-x-clip text-white w-full flex flex-col items-center justify-center py-16 md:py-40 select-none">
+    <section id="projects" ref={containerRef} className="bg-[#0b1f39] min-h-0 md:min-h-[240vh] relative font-sans overflow-x-clip text-white w-full flex flex-col items-center justify-center py-16 md:py-40 select-none">
       
       {/* Background Netflix Cinematic Title Watermark */}
       <div className="absolute top-10 left-0 w-full flex items-start justify-center pointer-events-none z-0">
@@ -245,7 +245,7 @@ const Projects = () => {
           {/* Folder Back */}
           <div 
             ref={folderBackRef}
-            className="absolute w-[85vw] md:w-[32vw] max-w-[380px] aspect-video bg-[#141414] rounded-[24px] border border-red-600/40 shadow-[0_20px_50px_rgba(229,9,20,0.25)] flex items-center justify-center"
+            className="absolute w-[85vw] md:w-[32vw] max-w-[380px] aspect-video bg-[#102643] rounded-[24px] border border-red-600/40 shadow-[0_20px_50px_rgba(245,158,11,0.25)] flex items-center justify-center"
             style={{ zIndex: 5 }}
           >
             <div className="absolute -top-6 left-6 w-32 h-8 bg-[#1f1f1f] rounded-t-xl border-t border-red-600/30" />

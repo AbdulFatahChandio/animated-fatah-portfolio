@@ -17,7 +17,7 @@ function App() {
 
   return (
     <SmoothScroll enabled={!loading}>
-      <div className="page-shell bg-[#050505] min-h-screen text-white relative cursor-auto md:cursor-none selection:bg-red-600 selection:text-white">
+      <div className="page-shell bg-[#081b33] min-h-screen text-white relative cursor-auto md:cursor-none selection:bg-red-600 selection:text-white">
         {loading && <NetflixPreloader onComplete={() => setLoading(false)} />}
         <CustomCursor />
         {/* Scrolls away with the page — not fixed */}

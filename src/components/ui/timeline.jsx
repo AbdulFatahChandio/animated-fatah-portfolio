@@ -113,8 +113,8 @@ export default function Timeline({
   periodLabel = '2025 — 2026',
   textColor = '#ffffff',
   mutedTextColor = 'rgba(255,255,255,0.55)',
-  activeColor = '#E50914',
-  backgroundColor = '#050505',
+  activeColor = '#f59e0b',
+  backgroundColor = '#081b33',
   imageUrl = 'https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=1400&q=80',
   imageAlt = 'Developers collaborating in a modern workspace',
   duration,
@@ -273,7 +273,7 @@ export default function Timeline({
           ref={wholeSliderRef}
           className="mr-[2vw] flex h-[30vw] w-[248vw] items-center gap-[6.5vw] px-[6vw] max-[600px]:h-auto max-[600px]:min-h-0 max-[600px]:flex-1 max-[600px]:w-[820vw] max-[600px]:items-start max-[600px]:gap-[8vw] max-[600px]:px-[5vw]"
         >
-          <div className="h-full w-[30vw] shrink-0 overflow-hidden rounded-[1vw] border border-white/10 shadow-[0_0_40px_rgba(229,9,20,0.15)] max-[600px]:h-[min(52vw,240px)] max-[600px]:w-[82vw] max-[600px]:rounded-[4vw]">
+          <div className="h-full w-[30vw] shrink-0 overflow-hidden rounded-[1vw] border border-white/10 shadow-[0_0_40px_rgba(245,158,11,0.15)] max-[600px]:h-[min(52vw,240px)] max-[600px]:w-[82vw] max-[600px]:rounded-[4vw]">
             <img
               src={imageUrl}
               alt={imageAlt}
@@ -285,12 +285,12 @@ export default function Timeline({
           <div className="relative h-full w-full max-[600px]:min-h-[70vw]">
             <div className="w-full absolute left-0 top-[49%] -translate-y-1/2 flex items-center h-fit max-[600px]:top-[40%]">
               <div
-                className="h-[0.8vw] max-[600px]:h-[2vw] max-[600px]:w-[2vw] w-[0.8vw] rounded-full shadow-[0_0_12px_rgba(229,9,20,0.8)]"
+                className="h-[0.8vw] max-[600px]:h-[2vw] max-[600px]:w-[2vw] w-[0.8vw] rounded-full shadow-[0_0_12px_rgba(245,158,11,0.8)]"
                 style={activeStyle}
               />
               <div className="h-px w-[0%] rounded-full journey-line" style={activeStyle} />
               <div
-                className="h-[0.8vw] max-[600px]:h-[2vw] max-[600px]:w-[2vw] w-[0.8vw] rounded-full shadow-[0_0_12px_rgba(229,9,20,0.8)]"
+                className="h-[0.8vw] max-[600px]:h-[2vw] max-[600px]:w-[2vw] w-[0.8vw] rounded-full shadow-[0_0_12px_rgba(245,158,11,0.8)]"
                 style={activeStyle}
               />
             </div>

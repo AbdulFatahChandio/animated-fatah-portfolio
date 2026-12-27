@@ -28,7 +28,7 @@ const FooterSocialIcons = () => {
   const [hoveredIndex, setHoveredIndex] = useState(null);
 
   return (
-    <div className="relative flex items-center gap-0.5 px-1.5 py-1.5 rounded-2xl bg-[#0b0b0b] border border-white/10 shadow-[0_0_30px_rgba(229,9,20,0.08)]">
+    <div className="relative flex items-center gap-0.5 px-1.5 py-1.5 rounded-2xl bg-[#0b1f39] border border-white/10 shadow-[0_0_30px_rgba(245,158,11,0.08)]">
       <div className="absolute inset-0 rounded-2xl bg-gradient-to-b from-red-600/[0.06] to-transparent pointer-events-none" />
 
       {socials.map((social, index) => (
@@ -64,14 +64,14 @@ const FooterSocialIcons = () => {
           />
 
           <span
-            className={`absolute -top-10 left-1/2 -translate-x-1/2 px-2.5 py-1 rounded-md bg-[#141414] border border-red-600/40 text-white text-[10px] font-mono uppercase tracking-widest whitespace-nowrap shadow-[0_8px_24px_rgba(0,0,0,0.8)] transition-all duration-300 ease-out ${
+            className={`absolute -top-10 left-1/2 -translate-x-1/2 px-2.5 py-1 rounded-md bg-[#102643] border border-red-600/40 text-white text-[10px] font-mono uppercase tracking-widest whitespace-nowrap shadow-[0_8px_24px_rgba(0,0,0,0.8)] transition-all duration-300 ease-out ${
               hoveredIndex === index
                 ? 'opacity-100 translate-y-0'
                 : 'opacity-0 translate-y-1 pointer-events-none'
             }`}
           >
             {social.name} //
-            <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 size-2 rotate-45 bg-[#141414] border-r border-b border-red-600/40" />
+            <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 size-2 rotate-45 bg-[#102643] border-r border-b border-red-600/40" />
           </span>
         </a>
       ))}

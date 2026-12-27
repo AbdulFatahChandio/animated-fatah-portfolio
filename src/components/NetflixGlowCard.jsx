@@ -20,7 +20,7 @@ const NetflixGlowCard = ({ children, className = '' }) => {
         current.current.y += (target.current.y - current.current.y) * 0.12;
         const x = current.current.x * 100;
         const y = current.current.y * 100;
-        spot.style.background = `radial-gradient(480px circle at ${x}% ${y}%, rgba(229,9,20,0.22), transparent 55%)`;
+        spot.style.background = `radial-gradient(480px circle at ${x}% ${y}%, rgba(245,158,11,0.22), transparent 55%)`;
         spot.style.opacity = hovering.current ? '1' : '0';
       }
       raf.current = requestAnimationFrame(tick);
@@ -47,7 +47,7 @@ const NetflixGlowCard = ({ children, className = '' }) => {
       onMouseLeave={() => {
         hovering.current = false;
       }}
-      className={`netflix-soft-card relative h-full rounded-[2.5rem] bg-[#141414] border border-white/[0.08] overflow-hidden transition-[border-color,box-shadow,transform] duration-500 ease-out will-change-transform hover:-translate-y-1 hover:border-red-600/45 hover:shadow-[0_28px_60px_rgba(0,0,0,0.75),0_0_40px_rgba(229,9,20,0.12)] ${className}`}
+      className={`netflix-soft-card relative h-full rounded-[2.5rem] bg-[#102643] border border-white/[0.08] overflow-hidden transition-[border-color,box-shadow,transform] duration-500 ease-out will-change-transform hover:-translate-y-1 hover:border-red-600/45 hover:shadow-[0_28px_60px_rgba(0,0,0,0.75),0_0_40px_rgba(245,158,11,0.12)] ${className}`}
     >
       <div
         ref={spotRef}

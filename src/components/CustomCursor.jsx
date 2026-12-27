@@ -78,14 +78,14 @@ const CustomCursor = () => {
         ref={spotlightRef}
         className="fixed top-0 left-0 w-[700px] h-[700px] rounded-full pointer-events-none z-[9998] opacity-0 blur-[100px] transition-opacity duration-300"
         style={{
-          background: 'radial-gradient(circle, rgba(229,9,20,0.2) 0%, rgba(229,9,20,0.06) 45%, transparent 75%)'
+          background: 'radial-gradient(circle, rgba(245,158,11,0.2) 0%, rgba(245,158,11,0.06) 45%, transparent 75%)'
         }}
       ></div>
 
       {/* Global Custom Cursor Dot */}
       <div
         ref={dotRef}
-        className="fixed top-0 left-0 z-[9999] pointer-events-none w-3 h-3 bg-red-600 rounded-full shadow-[0_0_15px_#E50914]"
+        className="fixed top-0 left-0 z-[9999] pointer-events-none w-3 h-3 bg-red-600 rounded-full shadow-[0_0_15px_#f59e0b]"
       ></div>
 
       {/* Global Custom Cursor Ring */}

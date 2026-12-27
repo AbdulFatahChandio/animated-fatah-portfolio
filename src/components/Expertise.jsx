@@ -55,7 +55,7 @@ const Services = () => {
     <section
       id="services"
       ref={sectionRef}
-      className="relative w-full bg-[#0b0b0b] text-white py-28 md:py-36 px-5 md:px-14 overflow-hidden"
+      className="relative w-full bg-[#0b1f39] text-white py-28 md:py-36 px-5 md:px-14 overflow-hidden"
     >
       <div className="absolute top-1/4 right-10 w-[500px] h-[500px] bg-red-600/10 rounded-full blur-[160px] pointer-events-none" />
       <div className="relative z-10 max-w-7xl mx-auto w-full">

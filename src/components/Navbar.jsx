@@ -24,12 +24,12 @@ const Navbar = () => {
   }, []);
 
   return (
-    <header className="relative z-50 w-full border-b border-white/10 bg-[#0b0b0b]">
+    <header className="relative z-50 w-full border-b border-white/10 bg-[#0b1f39]">
       <div className="w-full max-w-7xl mx-auto px-6 md:px-12 py-4 md:py-5 flex items-center justify-between">
         <a
           href="#home"
           aria-label="Abdul Fatah home"
-          className="text-lg md:text-xl font-black text-red-600 tracking-tighter flex items-center gap-2 drop-shadow-[0_2px_15px_rgba(229,9,20,0.9)]"
+          className="text-lg md:text-xl font-black text-red-600 tracking-tighter flex items-center gap-2 drop-shadow-[0_2px_15px_rgba(245,158,11,0.35)]"
         >
           <img src="/Fatah.webp" alt="" className="size-8 rounded-full object-cover" />
           <span>ABDUL FATAH</span>
@@ -57,7 +57,7 @@ const Navbar = () => {
             href="https://www.linkedin.com/in/abdul-fatah-chandio/"
             target="_blank"
             rel="noopener noreferrer"
-            className="min-h-11 inline-flex items-center px-5 rounded bg-red-600 hover:bg-red-700 text-white font-bold text-xs uppercase tracking-widest transition-all duration-300 shadow-[0_0_20px_rgba(229,9,20,0.6)] hover:scale-105 active:scale-95"
+            className="min-h-11 inline-flex items-center px-5 rounded bg-amber-700 hover:bg-amber-800 text-white font-bold text-xs uppercase tracking-widest transition-all duration-300 shadow-[0_0_20px_rgba(245,158,11,0.35)] hover:scale-105 active:scale-95"
           >
             Hire Me
           </a>
@@ -65,7 +65,7 @@ const Navbar = () => {
       </div>
 
       {menuOpen && (
-        <nav className="md:hidden absolute top-full left-6 right-6 mt-2 flex flex-col rounded-xl border border-white/15 bg-[#141414]/95 backdrop-blur-md p-2 shadow-2xl z-50">
+        <nav className="md:hidden absolute top-full left-6 right-6 mt-2 flex flex-col rounded-xl border border-white/15 bg-[#102643]/95 backdrop-blur-md p-2 shadow-2xl z-50">
           {sectionLinks.map(([href, label]) => (
             <a
               key={href}

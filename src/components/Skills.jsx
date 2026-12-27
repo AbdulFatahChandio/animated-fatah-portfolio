@@ -64,7 +64,7 @@ const slides = skillCategories.map((category, i) => ({
   overlay: (
     <div
       className={`flex h-full flex-col justify-between p-6 md:p-8 ${
-        'bg-gradient-to-t from-black via-black/75 to-black/25'
+        'bg-gradient-to-t from-[#081b33] via-[#081b33]/75 to-[#081b33]/25'
       }`}
     >
       <div className="flex items-center justify-between gap-3">
@@ -86,7 +86,7 @@ const slides = skillCategories.map((category, i) => ({
         {category.skills.map((skill) => (
           <span
             key={skill}
-            className="rounded border border-white/20 bg-black/50 px-2.5 py-1 font-mono text-[11px] text-white/90 backdrop-blur-sm"
+            className="rounded border border-white/20 bg-[#0b1f39]/80 px-2.5 py-1 font-mono text-[11px] text-white/90 backdrop-blur-sm"
           >
             {skill}
           </span>
@@ -160,17 +160,17 @@ const Skills = () => {
     <section
       id="skills"
       ref={sectionRef}
-      className="relative w-full bg-[#0b0b0b] text-white overflow-x-clip"
+      className="relative w-full bg-[#0b1f39] text-white overflow-x-clip"
     >
       <div
         ref={pinRef}
         className="relative flex min-h-[100svh] flex-col justify-center py-20 md:py-8"
       >
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-tr from-black via-[#140203] to-black opacity-80" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-tr from-[#081b33] via-[#0b1f39] to-[#081b33] opacity-80" />
         <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
           <h1
             className="text-[22vw] md:text-[16vw] font-black uppercase leading-none tracking-tighter text-transparent mix-blend-overlay"
-            style={{ WebkitTextStroke: '2px rgba(229,9,20,0.28)' }}
+            style={{ WebkitTextStroke: '2px rgba(245,158,11,0.28)' }}
             aria-hidden="true"
           >
             SKILLS

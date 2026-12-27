@@ -2,12 +2,12 @@ import FooterSocialIcons from './FooterSocialIcons';
 
 const Footer = () => {
   return (
-    <footer className="bg-[#050505] text-white py-16 px-6 md:px-12 border-t border-white/10 select-none relative z-10">
+    <footer className="bg-[#081b33] text-white py-16 px-6 md:px-12 border-t border-white/10 select-none relative z-10">
       <div className="max-w-7xl mx-auto flex flex-col space-y-12">
         
         {/* Top Section: Brand & Quick Links */}
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 pb-12 border-b border-white/10">
-          <div className="flex items-center gap-3 text-xl font-black text-red-600 tracking-tighter drop-shadow-[0_2px_15px_rgba(220,38,38,0.9)]">
+          <div className="flex items-center gap-3 text-xl font-black text-red-600 tracking-tighter drop-shadow-[0_2px_15px_rgba(245,158,11,0.35)]">
             <img src="/Fatah.webp" alt="" className="size-10 rounded-full object-cover" />
             <span>ABDUL FATAH</span>
           </div>

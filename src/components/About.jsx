@@ -42,14 +42,14 @@ const About = () => {
     <section
       id="about"
       ref={sectionRef}
-      className="relative w-full min-h-screen bg-[#050505] text-white py-28 md:py-36 px-5 md:px-14 flex flex-col justify-center select-none overflow-x-hidden"
+      className="relative w-full min-h-screen bg-[#081b33] text-white py-28 md:py-36 px-5 md:px-14 flex flex-col justify-center select-none overflow-x-hidden"
     >
       <div className="absolute top-1/4 left-10 w-[500px] h-[500px] bg-red-600/10 rounded-full blur-[160px] pointer-events-none" />
       <div className="absolute bottom-10 right-10 w-[500px] h-[500px] bg-red-900/10 rounded-full blur-[160px] pointer-events-none" />
 
       <div className="relative z-10 max-w-7xl mx-auto w-full space-y-20">
         <div className="flex flex-col items-start space-y-5">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded bg-black/80 backdrop-blur-2xl border border-red-600/40 text-xs font-mono uppercase tracking-widest text-white shadow-2xl">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded bg-[#102643]/90 backdrop-blur-2xl border border-red-600/40 text-xs font-mono uppercase tracking-widest text-white shadow-2xl">
             <span className="w-2 h-2 rounded-full bg-red-600 animate-ping" />
             <span className="text-red-500 font-bold">EPISODE 01</span>
             <span className="text-white/40">|</span>
@@ -57,7 +57,7 @@ const About = () => {
           </div>
           <h2 className="text-4xl md:text-6xl font-black tracking-tighter text-white">
             ABOUT <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-rose-600 to-red-700 drop-shadow-[0_0_30px_rgba(229,9,20,0.4)]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-rose-600 to-red-700 drop-shadow-[0_0_30px_rgba(245,158,11,0.4)]">
               ABDUL FATAH.
             </span>
           </h2>
