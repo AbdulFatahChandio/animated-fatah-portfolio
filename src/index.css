@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-float: float 6s ease-in-out infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+  }
+}
+
+/* Phone layout is 320px through 767px. Wide layout is 768px and above.
+   Do NOT set overflow-x on html/body — it creates a containing block and
+   makes position:fixed nav scroll away with the page. Clip on .page-shell. */
+html {
+  /* Lenis owns wheel smoothing; keep native smooth for in-page #anchors. */
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  color: #fff;
+}
+
+.page-shell {
+  /* clip both axes so overflow-x:clip does not force overflow-y:auto
+     (that falsely becomes Glyph Portal's scroll parent on wide screens). */
+  overflow: clip;
+  width: 100%;
+}
+
+/* Soft cinematic card rim — no spinning beam */
+.netflix-soft-rim {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  background: linear-gradient(
+    165deg,
+    rgba(229, 9, 20, 0.08) 0%,
+    transparent 42%,
+    transparent 100%
+  );
+  opacity: 0.65;
+  transition: opacity 0.5s ease;
+}
+
+.netflix-soft-card:hover .netflix-soft-rim {
+  opacity: 1;
+  background: linear-gradient(
+    165deg,
+    rgba(229, 9, 20, 0.16) 0%,
+    transparent 48%,
+    transparent 100%
+  );
+}
+
+[data-aos="drop-bounce"] {
+  opacity: 0;
+}
+[data-aos="drop-bounce"].aos-animate {
+  animation: dropBounce 1.2s cubic-bezier(0.28, 0.84, 0.42, 1) forwards;
+}
+
+@keyframes dropBounce {
+  0% { transform: translateY(-300px); opacity: 0; }
+  50% { transform: translateY(0); opacity: 1; }
+  65% { transform: translateY(-40px); opacity: 1; }
+  80% { transform: translateY(0); opacity: 1; }
+  90% { transform: translateY(-15px); opacity: 1; }
+  100% { transform: translateY(0); opacity: 1; }
+}
